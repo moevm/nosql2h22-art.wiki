@@ -1,0 +1,1 @@
+Скринкаст прототипа доступен по [ссылке](https://www.youtube.com/watch?v=hLTLRVsCxOQ)
